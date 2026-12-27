@@ -1,0 +1,299 @@
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 900px;
+  margin: 0 auto;
+  gap: 24px;
+  align-items: start;
+}
+
+.booking-form {
+  padding: 30px;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.booking-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #555b52;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  outline: none;
+  background: #fbfaf5;
+  color: var(--ink);
+  font: 400 13px var(--sans);
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  border-color: var(--green2);
+  box-shadow: 0 0 0 3px #dce5d9;
+}
+
+.wide-label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 16px 0;
+}
+
+.form-note {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.online-hero {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 75px;
+  align-items: center;
+  padding: 55px 0 65px;
+}
+
+.online-hero h1 {
+  max-width: 580px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 12px 12px 0 var(--sage);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.progress {
+  height: 8px;
+  overflow: hidden;
+  margin: 18px 0 8px;
+  border-radius: 20px;
+  background: var(--cream2);
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  border-radius: 20px;
+  background: var(--green);
+}
+
+.form-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 20px;
+}
+
+.form-heading h3 {
+  margin: 0;
+}
+
+.form-heading p {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.step-number {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sage);
+  color: var(--green);
+  font: 500 15px var(--serif);
+}
+
+.form-heading-spaced {
+  margin-top: 28px;
+}
+
+.task-entry {
+  display: flex;
+  gap: 9px;
+}
+
+.task-entry input {
+  min-width: 0;
+  flex: 1;
+}
+
+.task-entry .button {
+  padding: 10px 15px;
+  white-space: nowrap;
+}
+
+.editable-tasks,
+.monitor-tasks {
+  margin: 13px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.editable-tasks li,
+.monitor-tasks li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 7px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.task-remove {
+  border: 0;
+  background: none;
+  color: #9b6556;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.empty-state {
+  border-style: dashed !important;
+  color: var(--muted);
+}
+
+.session-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-pill {
+  padding: 8px 13px;
+  border-radius: 30px;
+  background: var(--sage);
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.monitor-dashboard {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  gap: 20px;
+}
+
+.timer-panel {
+  text-align: center;
+}
+
+.timer {
+  margin: 18px 0;
+  color: var(--green);
+  font: 500 clamp(45px, 6vw, 68px) var(--serif);
+}
+
+.timer-panel p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.timer-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.timer-actions .button {
+  padding: 10px 16px;
+}
+
+.task-panel h3 {
+  margin: 0;
+}
+
+.progress.large {
+  height: 10px;
+}
+
+.monitor-tasks li {
+  justify-content: flex-start;
+}
+
+.monitor-tasks input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green);
+}
+
+.monitor-tasks .task-done {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.checkin-note {
+  margin-top: 16px;
+  padding: 13px;
+  border-radius: 8px;
+  background: var(--sage);
+  color: var(--green);
+  font-size: 12px;
+}
+
+@media (max-width: 850px) {
+  .online-hero {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 650px) {
+  .online-hero,
+  .booking-layout,
+  .monitor-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .online-hero {
+    padding: 35px 0 50px;
+  }
+
+  .hero-image {
+    height: 300px;
+  }
+
+  .booking-form {
+    padding: 20px;
+  }
+
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .task-entry {
+    flex-direction: column;
+  }
+
+  .session-controls {
+    flex-wrap: wrap;
+  }
+}

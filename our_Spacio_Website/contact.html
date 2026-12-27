@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact & Offline Booking — Spacio</title>
+    <!-- Google Fonts & stylesheets -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <!-- Site header: logo, mobile menu button, navigation links, and CTA button -->
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+                <svg class="brand-symbol" viewBox="0 0 48 40" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <path d="M5 36V20C5 9.5 13.5 1 24 1s19 8.5 19 19v16" />
+                    <path d="M14 36V21c0-5.5 4.5-10 10-10s10 4.5 10 10v15" />
+                </svg>
+            </span> Spacio
+        </a>
+
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="spaces.html">Spaces</a>
+            <a href="online.html">Online Workspace</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+        <a class="button button-small" href="#offline-booking">Book Now →</a>
+    </header>
+
+
+
+    <main>
+        <!-- Hero  -->
+        <section class="contact-hero container">
+            <div>
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h1>Let's plan your <em>next workspace.</em></h1>
+                <p class="lead">Have a question, want to book a tour, or reserve a desk? We'd love to hear from you.</p>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+                alt="Bright modern coworking reception">
+        </section>
+
+
+
+        <!-- Offline booking section: reservation form and studio visit summary -->
+        <section class="section section-sand" id="offline-booking">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">BOOK A SEAT</p>
+                    <h2>Save a seat. <em>Tell us your goal.</em></h2>
+                    <p>Reserve an in-person desk or lounge seat at the studio.</p>
+                </div>
+
+                <div class="booking-layout">
+                    <!-- Booking form -->
+                    <form class="panel booking-form" id="offlineBooking">
+                        <div class="field-grid">
+                            <label>Space
+                                <select id="offlineSpace">
+                                    <option>Silent Focus Desk</option>
+                                    <option>Lounge Seat</option>
+                                    <option>Private Pod</option>
+                                </select>
+                            </label>
+
+
+                            <label>Date
+                                <input type="date" id="offlineDate" required>
+                            </label>
+
+
+                            <label>Start time
+                                <input type="time" id="offlineTime" value="10:00" required>
+                            </label>
+
+
+                            <label>Duration
+                                <select id="offlineDuration">
+                                    <option value="1">1 hour</option>
+                                    <option value="2" selected>2 hours</option>
+                                    <option value="3">3 hours</option>
+                                    <option value="4">4 hours</option>
+                                </select>
+                            </label>
+                            <label>Full name
+                                <input id="offlineName" placeholder="Your name" required>
+                            </label>
+
+                            <label>Email
+                                <input id="offlineEmail" type="email" placeholder="you@example.com" required>
+                            </label>
+                        </div>
+
+
+                        <label class="wide-label">What will you finish?
+                            <textarea id="offlineGoal" rows="3" placeholder="Write your main goal for this visit..."></textarea>
+                        </label>
+
+
+                        <!-- Submit & reset buttons -->
+                        <div class="form-actions">
+                            <button class="button" type="submit">Request booking →</button>
+                            <button class="button button-outline" type="button" id="resetOfflineBooking">Reset</button>
+                        </div>
+
+
+                        <!-- Live status message for form feedback -->
+                        <p class="form-note" id="offlineFeedback" aria-live="polite">Demo booking request — no payment
+                            or live reservation is made.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+        <!-- FAQ section: intro image and collapsible questions -->
+        <section class="section section-sand">
+            <div class="container faq-layout">
+                <div>
+                    <p class="eyebrow">FAQ</p>
+                    <h2>Questions, <em>answered.</em></h2>
+                    <img class="faq-photo"
+                        src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=85"
+                        alt="Workspace interior">
+                </div>
+
+                <div class="faq-list">
+                    <details open>
+                        <summary>How does the Task Monitor work?</summary>
+                        <p>You add one to three goals when you arrive. At each chosen interval, the monitor asks whether
+                            each goal is done, on track, or stuck.</p>
+                    </details>
+                    <details>
+                        <summary>Can I cancel or change my booking?</summary>
+                        <p>In this prototype, booking requests are saved locally for demonstration. A live cancellation
+                            policy can be connected when a booking backend is added.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need a membership?</summary>
+                        <p>No membership is required for a single desk booking. Membership options can be added later.</p>
+                    </details>
+                    <details>
+                        <summary>Do you offer online workspace sessions?</summary>
+                        <p>Yes. Visit the Online Workspace page to plan a focus session, add tasks, and use the session
+                            monitor.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer: brand info, navigation links, address, and contact details -->
+    <footer class="footer">
+        <div class="footer-brand">
+            <a class="brand brand-light" href="index.html">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg class="brand-symbol" viewBox="0 0 48 40" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                        <path d="M5 36V20C5 9.5 13.5 1 24 1s19 8.5 19 19v16" />
+                        <path d="M14 36V21c0-5.5 4.5-10 10-10s10 4.5 10 10v15" />
+                    </svg>
+                </span> Spacio
+            </a>
+            <p>Quiet desks. Honest check-ins.</p>
+        </div>
+        <div><b>Explore</b><a href="spaces.html">Spaces</a><a href="online.html">Online Workspace</a></div>
+        <div><b>Visit</b><span>48 London Row</span><span>Garden District</span><span>Mon–Fri, 7:00 to 22:00</span></div>
+        <div><b>Contact</b><a href="mailto:hello@spacio.studio">hello@spacio.studio</a><a href="tel:+10000000000">+1
+                (000) 000-0000</a></div>
+    </footer>
+
+    <!-- Shared and page-specific scripts -->
+    <script src="js/shared.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Online Workspace - Spacio</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/shared.css" />
+    <link rel="stylesheet" href="css/online.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg
+            class="brand-symbol"
+            viewBox="0 0 48 40"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path d="M5 36V20C5 9.5 13.5 1 24 1s19 8.5 19 19v16" />
+
+            <path d="M14 36V21c0-5.5 4.5-10 10-10s10 4.5 10 10v15" />
+          </svg>
+        </span>
+
+        Spacio
+      </a>
+
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+
+        <a href="spaces.html">Spaces</a>
+
+        <a class="active" href="online.html"> Online Workspace </a>
+
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="button button-small" href="#booking"> Book a session → </a>
+    </header>
+
+    <main>
+      <section class="online-hero container">
+        <div>
+          <p class="eyebrow">ONLINE WORKSPACE</p>
+
+          <h1>
+            Accountability that
+            <em>follows you home.</em>
+          </h1>
+
+          <p class="lead">
+            Plan your work, reserve focused time, and check in with your goals —
+            wherever you are.
+          </p>
+
+          <div class="actions">
+            <a class="button" href="#booking"> Book a session → </a>
+
+            <a class="text-link" href="#monitor"> See your monitor </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
+            alt="People working together in a workspace"
+          />
+        </div>
+      </section>
+
+      <section class="section section-sand" id="booking">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">RESERVE YOUR FOCUS TIME</p>
+
+            <h2>
+              Make a plan.
+              <em>We'll keep you to it.</em>
+            </h2>
+
+            <p>Choose a time, set your goals, and reserve your online room.</p>
+          </div>
+
+          <div class="booking-layout">
+            <form class="panel booking-form" id="onlineBooking">
+              <div class="form-heading">
+                <span class="step-number">01</span>
+
+                <div>
+                  <h3>Book your session</h3>
+
+                  <p>Tell us when you want to focus.</p>
+                </div>
+              </div>
+
+              <div class="field-grid">
+                <label>
+                  Date
+
+                  <input type="date" id="sessionDate" required />
+                </label>
+
+                <label>
+                  Start time
+
+                  <input type="time" id="sessionTime" value="10:00" required />
+                </label>
+
+                <label>
+                  Duration
+
+                  <select id="sessionDuration">
+                    <option value="30">30 minutes</option>
+
+                    <option value="60" selected>60 minutes</option>
+
+                    <option value="90">90 minutes</option>
+
+                    <option value="120">2 hours</option>
+                  </select>
+                </label>
+
+                <label>
+                  Room type
+
+                  <select id="roomType">
+                    <option>Solo Focus Room</option>
+
+                    <option>Team Meeting Room</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="form-heading form-heading-spaced">
+                <span class="step-number">02</span>
+
+                <div>
+                  <h3>Your goals</h3>
+
+                  <p>Add the tasks you want to finish in this session.</p>
+                </div>
+              </div>
+
+              <div class="task-entry">
+                <input
+                  id="newTask"
+                  type="text"
+                  placeholder="e.g. Finish the first draft of my proposal"
+                />
+
+                <button class="button" type="button" id="addTask">
+                  Add task +
+                </button>
+              </div>
+
+              <ul class="editable-tasks" id="bookingTasks">
+                <li class="empty-state">
+                  Your task list is empty. Add your first goal above.
+                </li>
+              </ul>
+
+              <label class="wide-label">
+                Anything your host should know?
+
+                <textarea
+                  id="sessionNote"
+                  rows="3"
+                  placeholder="Optional notes for your session..."
+                >
+                </textarea>
+              </label>
+
+              <button class="button full" type="submit">
+                Confirm online session →
+              </button>
+
+              <p class="form-note" id="bookingFeedback" aria-live="polite">
+                Demo booking: your session is ready.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="monitor">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">YOUR SESSION MONITOR</p>
+
+            <h2>
+              Stay present.
+              <em>See your progress.</em>
+            </h2>
+
+            <p>Your personal focus board updates as you complete each task.</p>
+          </div>
+
+          <div class="session-controls">
+            <span class="status-pill" id="sessionStatus"> Not started </span>
+
+            <button class="button" id="startSession" type="button">
+              Start focus session ▶
+            </button>
+          </div>
+        </div>
+
+        <div class="monitor-dashboard">
+          <div class="panel timer-panel">
+            <p class="eyebrow">TIME REMAINING</p>
+
+            <div class="timer" id="timerDisplay">60:00</div>
+
+            <p id="timerCaption">Your timer is ready when you are.</p>
+
+            <div class="timer-actions">
+              <button class="button" id="pauseSession" type="button" disabled>
+                Pause
+              </button>
+
+              <button
+                class="button button-outline"
+                id="resetSession"
+                type="button"
+              >
+                Reset
+              </button>
+            </div>
+          </div>
+
+          <div class="panel task-panel">
+            <div class="monitor-top">
+              <h3>Session to-do list</h3>
+
+              <span id="progressLabel"> 0% complete </span>
+            </div>
+
+            <div class="progress large">
+              <span id="taskProgress" style="width: 0%"> </span>
+            </div>
+
+            <ul class="monitor-tasks" id="monitorTasks">
+              <li class="empty-state">Your booked tasks will appear here.</li>
+            </ul>
+
+            <div class="checkin-note">
+
+              <span id="checkinText">
+                Your check-in will appear here once your session begins.
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              class="brand-symbol"
+              viewBox="0 0 48 40"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M5 36V20C5 9.5 13.5 1 24 1s19 8.5 19 19v16" />
+
+              <path d="M14 36V21c0-5.5 4.5-10 10-10s10 4.5 10 10v15" />
+            </svg>
+          </span>
+
+          Spacio
+        </a>
+
+        <p>Quiet desks. Honest check-ins.</p>
+      </div>
+
+      <div>
+        <b>Explore</b>
+
+        <a href="spaces.html">Spaces</a>
+
+        <a href="online.html">Online Workspace</a>
+      </div>
+
+      <div>
+        <b>Visit</b>
+
+        <span>48 London Row</span>
+
+        <span>Garden District</span>
+
+        <span>Online rooms open 24/7</span>
+      </div>
+
+      <div>
+        <b>Contact</b>
+
+        <a href="mailto:hello@spacio.studio"> hello@spacio.studio </a>
+
+        <a href="tel:+10000000000"> +1 (000) 000-0000 </a>
+      </div>
+    </footer>
+
+    <script src="js/shared.js"></script>
+
+    <script src="js/online.js"></script>
+  </body>
+</html>
+

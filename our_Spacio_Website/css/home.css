@@ -1,0 +1,181 @@
+/* Hero section: two-column intro layout */
+.hero {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 38px 0 40px
+}
+
+.hero-copy {
+    padding: 22px 0
+}
+
+/* Hero photo frame and image cover fitting */
+.photo-frame {
+    height: 390px;
+    overflow: hidden;
+    border-radius: 16px 16px 16px 64px;
+    box-shadow: 12px 12px 0 var(--sage)
+}
+
+.photo-frame img,
+.space-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+/* Key metrics strip with vertical dividers */
+.stats-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px 0 55px
+}
+
+.stats-strip div {
+    padding: 0 26px;
+    border-right: 1px solid var(--line)
+}
+
+.stats-strip div:first-child {
+    padding-left: 12px
+}
+
+.stats-strip div:last-child {
+    border: 0
+}
+
+.stats-strip strong {
+    display: block;
+    font: 500 31px var(--serif)
+}
+
+.stats-strip span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px
+}
+
+/* Space cards and inner content body */
+.space-card {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: var(--white)
+}
+
+.space-card>img {
+    height: 190px
+}
+
+.card-body {
+    padding: 18px
+}
+
+.card-body p {
+    margin-bottom: 12px;
+    color: var(--muted);
+    font-size: 12px
+}
+
+.card-body .text-link {
+    font-size: 12px
+}
+
+/* Monitor preview section and numbered steps list */
+.monitor-preview {
+    display: grid;
+    grid-template-columns: 1fr ;
+    gap: 80px;
+    align-items: center;
+    padding-top: 78px;
+    padding-bottom: 78px
+}
+
+.monitor-preview h2 {
+    max-width: 440px
+}
+
+.steps {
+    margin: 26px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step
+}
+
+.steps li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 15px 0;
+    font-size: 13px;
+    counter-increment: step
+}
+
+.steps li:before {
+    display: grid;
+    width: 26px;
+    height: 26px;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--sage);
+    color: var(--green);
+    font-weight: 700;
+    content: counter(step)
+}
+
+
+/* Tablet breakpoint adjustments */
+@media(max-width:850px) {
+    .hero {
+        gap: 30px
+    }
+
+
+}
+
+
+
+/* Mobile breakpoint adjustments */
+@media(max-width:650px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 28px
+    }
+
+    .hero {
+        padding-top: 20px
+    }
+
+    .hero-copy {
+        padding: 0
+    }
+
+    .photo-frame {
+        height: 270px;
+        border-radius: 12px 12px 12px 42px
+    }
+
+    .stats-strip {
+        padding-bottom: 35px
+    }
+
+    .stats-strip div {
+        padding: 0 10px
+    }
+
+    .stats-strip strong {
+        font-size: 25px
+    }
+
+    .stats-strip span {
+        font-size: 10px
+    }
+
+    .space-card>img {
+        height: 210px
+    }
+
+}
